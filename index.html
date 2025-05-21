@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Mercadão da Paz</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="cabeçalhu.css" />
+    <link rel="stylesheet" href="banner.css" />
+    <link rel="icon" type="image/png" href="logo.png" />
+  </head>
+  <!-- ideias:
+ Colocar botões na página inicial, talvez dentro dos containers escrito "Compre aqui";
+ Adicionar o link das páginas dos produtos dentro do container, talvez adicionando uma tag a dentro da div;
+ Depois do cabeçalho pode ter um banner com uma foto de mercado;-->
+  <style>
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    body {
+      margin: 0;
+    } /* setup padrão */
+  </style>
+  <body>
+    <!-- Classes padrões:
+    container = mexe em todos os containers criados;
+    FotoProduto = padroniza todos as fotos de produtos;
+    produto = edições relacionadas ao título de cada produto;
+    preço = edições relacionadas a definição de preços;
+   -->
+    <header class="cabeçalho">
+      <!-- header: div para o cabeçalho-->
+      <img class="logo" src="logo.png" alt="" />
+      <h1 class="name">Mercadão da paz</h1>
+      <img class="menu" src="riscos.png" alt="" />
+    </header>
+    <section class="market">
+      <h1 class="titulobanner">Onde comprar bem é viver em paz!</h1>
+      <a class="botão" href="historia.html"
+        >Clique aqui para conhecer nossa história</a
+      >
+    </section>
+    <section class="linha">
+      <!-- para as sessões de blocos da primeira linha-->
+      <div class="container">
+        <!-- box para o produto carne-->
+        <img class="FotoProduto" src="beef-steak.png" alt="" />
+        <h2 class="produto">Carnes de gado</h2>
+        <p class="preço">A partir de R$30,00</p>
+        <a class="Botãoproduto" href="paginacarne.html"
+          >Clique aqui para comprar!</a
+        >
+      </div>
+      <div class="container">
+        <!-- box para o produto vegetais e frutas-->
+        <img class="FotoProduto" src="vg.png" alt="" />
+        <h2 class="produto">Vegetais e frutas</h2>
+        <p class="preço">A partir de R$ 5,00</p>
+        <a class="Botãoproduto" href="paginacarne.html"
+          >Clique aqui para comprar!</a
+        >
+      </div>
+      <div class="container">
+        <!-- box para o produto padaria e confeitaria-->
+        <img class="Fotopadaria" src="padaria.png" alt="" />
+        <h2 class="produto">Padaria e confeitaria</h2>
+        <p class="preço">A partir de R$5,00</p>
+        <a class="Botãoproduto" href="paginapadaria.html"
+          >Clique aqui para comprar!</a
+        >
+      </div>
+      <div class="container">
+        <!-- box para o produto Bebidas-->
+        <img class="FotoProduto" src="drink.png" alt="" />
+        <h2 class="produto">Bebidas</h2>
+        <p class="preço">A partir de R$12,00</p>
+        <a class="Botãoproduto" href="paginadrink.html"
+          >Clique aqui para comprar!</a
+        >
+      </div>
+    </section>
+    <section class="linha">
+      <div class="container">
+        <!-- box para o produto produtos de limpeza-->
+        <img class="FotoProduto" src="limpeza.png" alt="" />
+        <h2 class="produto">Produtos de limpeza</h2>
+        <p class="preço">A partir de R$20,00</p>
+        <a class="Botãoproduto" href="paginalimpeza.html"
+          >Clique aqui para comprar!</a
+        >
+      </div>
+      <div class="container">
+        <!-- box para o produto furtos do mar-->
+        <img class="FotoProduto" src="shrimp.png" alt="" />
+        <h2 class="produto">Frutos do mar</h2>
+        <p class="preço">A partir de R$50,00</p>
+        <a class="Botãoproduto" href="paginapeixe.html"
+          >Clique aqui para comprar!</a
+        >
+      </div>
+      <div class="container">
+        <!-- box para o produto produtos para pets-->
+        <img class="FotoProduto" src="pets.png" alt="" />
+        <h2 class="produto">Produtos para pets</h2>
+        <p class="preço">A partir de R$10,00</p>
+        <a class="Botãoproduto" href="paginapets.html"
+          >Clique aqui para comprar!</a
+        >
+      </div>
+      <div class="container">
+        <!-- box para o produto itens para bebês-->
+        <img class="FotoProduto" src="baby-boy.png" alt="" />
+        <h2 class="produto">Itens para bebês</h2>
+        <p class="preço">A partir de R$20,00</p>
+        <a class="Botãoproduto" href="paginababys.html"
+          >Clique aqui para comprar!</a
+        >
+      </div>
+    </section>
+  </body>
+</html>

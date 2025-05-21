@@ -1,0 +1,58 @@
+/* Código CSS destinado ao style dos containers com produtos na página principal */
+.container {
+  background-color: whitesmoke;
+  box-shadow: 0px 2px 5px gray;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  width: 250px;
+  height: 290px;
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0px;
+  border-radius: 10px;
+}
+.FotoProduto {
+  width: 150px;
+  height: 150px;
+  display: block; /* necessário para margin funcionar */
+  margin: 0 auto;
+}
+.Fotopadaria {
+  width: 130px;
+  height: 130px;
+  display: block; /* necessário para margin funcionar */
+  margin: 0 auto;
+}
+
+.produto {
+  text-align: center;
+  margin-top: 0px;
+}
+.preço {
+  text-align: center;
+}
+.linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.sessão {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.Botãoproduto {
+  font-size: 12px;
+  height: 23px;
+  width: 180px;
+  background-color: greenyellow;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  line-height: 23px; /* Centraliza verticalmente o texto, é do mesmo tamanho que o height; */
+  display: inline-block;
+}

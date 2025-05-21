@@ -1,0 +1,11 @@
+/* Código CSS destinado ao style da página Nossa história */
+.começo {
+  border-radius: 8px;
+  background-color: greenyellow;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  line-height: 60px; /* Centraliza verticalmente o texto, é do mesmo tamanho que o height; */
+  display: inline-block;
+}

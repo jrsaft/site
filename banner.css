@@ -1,0 +1,30 @@
+/* Código CSS destinado ao style do banner na página principal */
+.market {
+  background-image: url("market.jpg");
+  background-size: cover;
+  background-position: center;
+  color: green;
+  text-align: center;
+  height: 364px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.botão {
+  font-size: 18px;
+  height: 60px;
+  width: 400px;
+  background-color: greenyellow;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  line-height: 60px; /* Centraliza verticalmente o texto, é do mesmo tamanho que o height; */
+  display: inline-block;
+}
+.titulobanner {
+  margin: 0px;
+  margin-bottom: 18px;
+  font-size: 60px;
+}
